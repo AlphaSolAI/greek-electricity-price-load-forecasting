@@ -28,6 +28,7 @@ __pycache__/
 *.out
 *.toc
 *.run.xml
-*.log
+thesis/*.log
+texput.log
 *.bak
 *.bak2
