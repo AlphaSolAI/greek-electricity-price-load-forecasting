@@ -10,3 +10,24 @@ __pycache__/
 *.pth
 *.pt
 .venv/
+
+# LaTeX build files and backups
+*.acn
+*.acr
+*.alg
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.glg
+*.glo
+*.gls
+*.ist
+*.lof
+*.lot
+*.out
+*.toc
+*.run.xml
+*.log
+*.bak
+*.bak2
